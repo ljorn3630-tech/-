@@ -734,5 +734,9 @@ CATEGORIES = ["screw", "metal_nut"]  # 仅重点类别
 | 推理需要固定 224×224 | 多尺度推理 | PaDiM |
 | CPU 推理慢 | TensorRT 量化加速 | 目标 <100ms |
 
----
-*本文档基于 MVTec AD 数据集、MAE/PatchCore/SimpleNet 官方论文及本项目的实际实现编写。*
+界面展示：
+<img width="582" height="365" alt="图片" src="https://github.com/user-attachments/assets/fbc5a51d-ec00-4eba-a7f9-28372a3c4c38" />
+<img width="569" height="372" alt="图片" src="https://github.com/user-attachments/assets/05a3207f-d548-4f3a-9c19-183a06d783ff" />
+<img width="340" height="723" alt="图片" src="https://github.com/user-attachments/assets/a02639aa-75d6-4c3b-a4e7-48c120e43f00" />
+
+
